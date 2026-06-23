@@ -58,7 +58,9 @@ function simple_css_register_setting() {
 	register_setting(
 		'simple_css',
 		'simple_css',
-		'simple_css_validate'
+		array(
+			'sanitize_callback' => 'simple_css_validate',
+		)
 	);
 }
 
